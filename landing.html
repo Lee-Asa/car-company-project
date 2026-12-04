@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RLO Automobile Company</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-slate-900 text-white">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+        <div class="text-2xl font-bold">
+            RLO<span class="text-blue-500"> Auto</span>
+        </div>
+
+        <nav class="hidden md:flex gap-8">
+            <a href="#" class="nav-link">Inventory</a>
+            <a href="#" class="nav-link">Sell/Trade</a>
+            <a href="#" class="nav-link">Service</a>
+            <a href="#" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="hidden md:block">
+            <button class="btn-primary">
+                Book a Call
+            </button>
+        </div>
+
+        <button id="menuButton" class="md:hidden">
+            ☰
+        </button>
+
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="hidden bg-slate-800">
+        <div class="flex flex-col p-4 gap-4">
+            <a href="#">Inventory</a>
+            <a href="#">Sell/Trade</a>
+            <a href="#">Service</a>
+            <a href="#">Contact</a>
+            <button class="btn-primary">
+                Book a Call
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero min-h-screen flex items-center">
+
+    <div class="container mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+            <div>
+                <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight">
+                    Find Your Next
+                    <span class="text-blue-500">
+                        Dream Car
+                    </span>
+                </h1>
+
+                <p class="mt-6 text-xl text-slate-300">
+                    Browse premium vehicles, compare pricing,
+                    and discover the perfect match for your budget.
+                </p>
+
+                <div class="mt-8 flex gap-4 flex-wrap">
+                    <button class="btn-primary">
+                        Shop Inventory
+                    </button>
+
+                    <button class="btn-secondary">
+                        Book a Call
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <img
+                    src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+                    alt="Luxury Vehicle"
+                    class="rounded-3xl shadow-2xl object-cover h-[500px] w-full"
+                >
+            </div>
+
+        </div>
+
+        <!-- SEARCH FILTERS -->
+        <div class="search-wrapper mt-16">
+
+            <div class="grid md:grid-cols-5 gap-4">
+
+                <select id="condition">
+                    <option value="all">Condition</option>
+                    <option>New</option>
+                    <option>Used</option>
+                </select>
+
+                <select id="make">
+                    <option value="all">Make</option>
+                </select>
+
+                <select id="model">
+                    <option value="all">Model</option>
+                </select>
+
+                <select id="price">
+                    <option value="all">Max Price</option>
+                    <option value="20000">$20,000</option>
+                    <option value="30000">$30,000</option>
+                    <option value="40000">$40,000</option>
+                    <option value="60000">$60,000</option>
+                </select>
+
+                <button id="searchBtn" class="btn-primary">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESULTS -->
+<section class="pb-20 px-6">
+
+    <div class="container mx-auto">
+
+        <div id="resultsContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        </div>
+
+        <div
+            id="noResults"
+            class="hidden text-center mt-12"
+        >
+            <h3 class="text-3xl font-bold mb-4">
+                No Exact Matches Found
+            </h3>
+
+            <button id="resetBtn" class="btn-primary">
+                Reset Filters
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
