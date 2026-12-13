@@ -31,8 +31,9 @@
             <a href="#" class="nav-link">Contact</a>
         </nav>
 
-        <div class="hidden md:block">
-            <button class="btn-primary">
+        <div class="flex items-center gap-4">
+            <a href="checkout.html" class="nav-link">Basket (<span id="count">0</span>) £<span id="total">0</span></a>
+            <button class="btn-primary hidden md:block">
                 Book a Call
             </button>
         </div>
@@ -162,6 +163,12 @@
 
 </section>
 
+<dialog id="popup" class="m-auto p-6 rounded-2xl bg-slate-800 text-white">
+    <p id="message" class="mb-4"></p>
+    <button id="closePopup" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-xl">Close</button>
+</dialog>
+
+<script src="js/basket.js"></script>
 <script src="js/index.js"></script>
 
 </body>
