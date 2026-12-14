@@ -28,11 +28,12 @@
             <a href="#" class="nav-link">Inventory</a>
             <a href="#" class="nav-link">Sell/Trade</a>
             <a href="servicing.html" class="nav-link">Service</a>
-            <a href="#" class="nav-link">Contact</a>
+            <a href="contact.html" class="nav-link">Contact</a>
         </nav>
 
-        <div class="hidden md:block">
-            <button class="btn-primary">
+        <div class="flex items-center gap-4">
+            <a href="checkout.html" class="nav-link">Basket (<span id="count">0</span>) £<span id="total">0</span></a>
+            <button class="btn-primary hidden md:block">
                 Book a Call
             </button>
         </div>
@@ -49,7 +50,7 @@
             <a href="#">Inventory</a>
             <a href="#">Sell/Trade</a>
             <a href="servicing.html">Service</a>
-            <a href="#">Contact</a>
+            <a href="contact.html">Contact</a>
             <button class="btn-primary">
                 Book a Call
             </button>
@@ -162,6 +163,20 @@
 
 </section>
 
+<footer class="footer flex justify-center gap-5 p-5 border-t border-slate-800">
+    <a href="about.html" class="hover:text-blue-500 transition">About Us</a>
+    <a href="contact.html" class="hover:text-blue-500 transition">Contact Us</a>
+    <a href="find.html" class="hover:text-blue-500 transition">Find Us</a>
+    <a href="privacy.html" class="hover:text-blue-500 transition">Privacy Policy</a>
+    <a href="accessibility.html" class="hover:text-blue-500 transition">Accessibility</a>
+</footer>
+
+<dialog id="popup" class="m-auto p-6 rounded-2xl bg-slate-800 text-white">
+    <p id="message" class="mb-4"></p>
+    <button id="closePopup" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-xl">Close</button>
+</dialog>
+
+<script src="js/basket.js"></script>
 <script src="js/index.js"></script>
 
 </body>
