@@ -1,0 +1,323 @@
+/* inter-300 - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-regular - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-500 - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-600 - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-700 - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* inter-800 - cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 800;
+  src: url('/fonts/inter-v20-cyrillic_cyrillic-ext_greek_greek-ext_latin_latin-ext_vietnamese-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid #e5e7eb;
+}
+
+html {
+    line-height: 1.5;
+    /* -webkit-text-size-adjust: 100%; */
+}
+
+body {
+    /* margin: 0; */
+    /* font-family: 'Inter', Arial, Helvetica, sans-serif; */
+    line-height: inherit;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0f172a; /* slate-900 */
+    color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, select {
+    font: inherit;
+    color: inherit;
+    background: none;
+    cursor: pointer;
+}
+
+/* ---------- Layout helpers ---------- */
+.container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 4.5rem;
+}
+
+@media (min-width: 640px)  { .container { max-width: 640px; } }
+@media (min-width: 768px)  { .container { max-width: 768px; } }
+@media (min-width: 1024px) { .container { max-width: 1024px; } }
+@media (min-width: 1280px) { .container { max-width: 1280px; } }
+@media (min-width: 1536px) { .container { max-width: 1536px; } }
+
+/* ---------- Header / Navbar ---------- */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    background-color: rgba(15, 23, 42, 0.95); /* slate-900/95 */
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e293b; /* slate-800 */
+}
+
+.header-inner {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+}
+
+.logo-accent {
+    color: #3b82f6; /* blue-500 */
+}
+
+.main-nav {
+    display: none;
+    gap: 2rem;
+}
+
+.nav-link:hover {
+    color: #3B82F6;
+}
+
+.header-cta {
+    display: none;
+}
+
+.menu-button {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .main-nav   { display: flex; }
+    .header-cta { display: block; }
+    .menu-button { display: none; }
+}
+
+.btn-primary{
+background:#3B82F6;
+padding:12px 24px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn-primary:hover{
+transform:translateY(-3px);
+background:#2563EB;
+}
+
+/* ---------- Mobile menu ---------- */
+.mobile-menu {
+    background-color: #1e293b; /* slate-800 */
+}
+
+.mobile-menu-inner {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-grid {
+    display: grid;
+    gap: 3rem;
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .hero-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.hero-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 800;
+    line-height: 1.25; /* leading-tight */
+}
+
+@media (min-width: 1024px) {
+    .hero-title { font-size: 4.5rem; }
+}
+
+.text-accent {
+    color: #3b82f6;
+}
+
+.hero-text {
+    margin-top: 1.5rem;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    color: #cbd5e1; /* slate-300 */
+}
+
+.hero-actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 1.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.body-types {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-bottom: 5rem;
+}
+
+.body-type-title {
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin: 2rem;
+    margin-left: 0;
+
+}
+
+.body-type-grid {
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+    padding-bottom: 3rem;
+}
+
+@media (min-width: 1024px) {
+    .body-type-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.body-type-grid h3 {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+
+.body-type-card {
+    background: #1E293B;
+    padding: 0px;
+    border-radius: 24px;
+    transition: 0.3s;
+}
+
+
+.body-type-card h3 {
+    padding: 24px;
+}
+
+.card-image {
+    object-fit: cover;
+    padding: 0;
+    border-radius: 24px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.body-type-grid :hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(59, 130, 246, .25);
+}
+/* ---------- Footer ---------- */
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;                     /* gap-5 */
+    padding: 1.25rem;                 /* p-5 */
+    border-top: 1px solid #1e293b;    /* border-t border-slate-800 */
+    flex-wrap: wrap;
+}
+
+.footer-link {
+    transition-property: color, background-color, border-color,
+        text-decoration-color, fill, stroke, opacity, box-shadow,
+        transform, filter, -webkit-backdrop-filter, backdrop-filter;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;       /* Tailwind's "transition" */
+}
+
+.footer-link:hover {
+    color: #3b82f6;                   /* blue-500 */
+}
+
+/* ---------- Utility used by JS toggles ---------- */
+.hidden {
+    display: none;
+}
