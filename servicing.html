@@ -30,7 +30,8 @@
             </nav>
 
             <div class="flex items-center gap-4">
-                <a href="checkout.html" class="nav-link">Basket (<span id="count">0</span>) £<span id="total">0</span></a>
+                <a href="checkout.html" class="nav-link">Basket (<span id="count">0</span>) £<span
+                        id="total">0</span></a>
                 <button class="btn-primary hidden md:block">Book a Call</button>
                 <button id="menuButton" class="md:hidden">☰</button>
             </div>
@@ -77,9 +78,10 @@
         <div class="container mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="vehicle-card">
                 <img src="images/servicing/brake.jpg" alt="Brakes" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Brakes</h3>
+                <h2>Brakes</h2>
                 <p>£150 each</p>
-                <select class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
+                <select aria-label="Quantity of Brakes"
+                    class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
                     <option>1</option>
                     <option>2</option>
                     <option>3</option>
@@ -89,21 +91,22 @@
             </div>
             <div class="vehicle-card">
                 <img src="images/servicing/engine.jpg" alt="Engine" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Engine</h3>
+                <h2>Engine</h2>
                 <p>£2500</p>
                 <button class="add btn-primary mt-4 block" data-name="Engine" data-price="2500">Add to basket</button>
             </div>
             <div class="vehicle-card">
                 <img src="images/servicing/door.jpg" alt="Bodywork" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Bodywork</h3>
+                <h2>Bodywork</h2>
                 <p>£2000</p>
                 <button class="add btn-primary mt-4 block" data-name="Bodywork" data-price="2000">Add to basket</button>
             </div>
             <div class="vehicle-card">
                 <img src="images/servicing/tyre.jpg" alt="Tyres" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Tyres</h3>
+                <h2>Tyres</h2>
                 <p>£90 each</p>
-                <select class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
+                <select aria-label="Quantity of Tyres"
+                    class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
                     <option>1</option>
                     <option>2</option>
                     <option>3</option>
@@ -113,9 +116,10 @@
             </div>
             <div class="vehicle-card">
                 <img src="images/servicing/alloy.jpg" alt="Alloys" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Alloys</h3>
+                <h2>Alloys</h2>
                 <p>£450 each</p>
-                <select class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
+                <select aria-label="Quantity of Alloys"
+                    class="qty bg-slate-900 border border-slate-700 rounded-lg mt-2 px-2 py-1">
                     <option>1</option>
                     <option>2</option>
                     <option>3</option>
@@ -125,7 +129,7 @@
             </div>
             <div class="vehicle-card">
                 <img src="images/servicing/oil.jpg" alt="Oil" class="w-full h-48 object-cover rounded-xl mb-4">
-                <h3>Oil</h3>
+                <h2>Oil</h2>
                 <p>£60</p>
                 <button class="add btn-primary mt-4 block" data-name="Oil" data-price="60">Add to basket</button>
             </div>
@@ -142,7 +146,7 @@
 
     <dialog id="popup" class="m-auto p-6 rounded-2xl bg-slate-800 text-white">
         <p id="message" class="mb-4"></p>
-        <button id="closePopup" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-xl">Close</button>
+        <button id="closePopup" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-xl">Close</button>
     </dialog>
 
     <script src="js/basket.js"></script>
