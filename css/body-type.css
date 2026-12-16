@@ -317,6 +317,15 @@ background:#2563EB;
     color: #3b82f6;                   /* blue-500 */
 }
 
+.results-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-bottom: 5rem;
+}
+
+
+
 /* ---------- Utility used by JS toggles ---------- */
 .hidden {
     display: none;
