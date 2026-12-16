@@ -89,8 +89,8 @@ container.innerHTML += `
 <h3>${vehicle.make} ${vehicle.model}</h3>
 <p>${vehicle.condition}</p>
 <p>$${vehicle.price.toLocaleString()}</p>
-<button class="btn-primary mt-4">
-View Details
+<button class="add btn-primary mt-4 block" data-name="${vehicle.make} ${vehicle.model}" data-price="${vehicle.price}">
+Add to basket
 </button>
 </div>
 `;
