@@ -1,4 +1,4 @@
-// Mock inventory. Replace images with your own files in /images if you like.
+// Mock inventory.
 const vehicles = [
   { id: 1,  year: 2024, make: "Toyota", model: "RAV4",      condition: "New",       body: "SUV",   price: 32500, mileage: 12,    transmission: "Automatic", drivetrain: "AWD", image: "" },
   { id: 2,  year: 2021, make: "Toyota", model: "Camry",     condition: "Used",      body: "Sedan", price: 22900, mileage: 38500, transmission: "Automatic", drivetrain: "FWD", image: "" },
@@ -22,7 +22,7 @@ function estimatePayment(price) {
   return Math.round(loan * r / (1 - Math.pow(1 + r, -n)));
 }
 
-// Build { Toyota: ["RAV4","Camry",...], ... } for the Make -> Model dropdowns
+// Build for the Make -> Model dropdowns
 const modelsByMake = {};
 vehicles.forEach(v => {
   if (!modelsByMake[v.make]) modelsByMake[v.make] = [];
