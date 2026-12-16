@@ -310,7 +310,7 @@ background:#2563EB;
         text-decoration-color, fill, stroke, opacity, box-shadow,
         transform, filter, -webkit-backdrop-filter, backdrop-filter;
     transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-    transition-duration: 150ms;       /* Tailwind's "transition" */
+    transition-duration: 150ms;       
 }
 
 .footer-link:hover {
