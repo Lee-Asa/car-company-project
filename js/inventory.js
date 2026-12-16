@@ -1,4 +1,4 @@
-// 1. Read the URL parameters
+// Read the URL parameters
 const params = new URLSearchParams(window.location.search);
 const filters = {
   condition: params.get("condition"),
@@ -8,7 +8,7 @@ const filters = {
   maxPrice: params.get("maxPrice") ? Number(params.get("maxPrice")) : null
 };
 
-// 2. Filter the data. A null/empty/"All" filter is ignored.
+// Filter the data. A null/empty/"All" filter is ignored.
 function isSet(value) {
   return value !== null && value !== "" && value.toLowerCase() !== "all";
 }
@@ -25,7 +25,7 @@ const matches = vehicles.filter(v => {
   return true;
 });
 
-// 3. Build a card for one vehicle
+// Build a card for one vehicle
 const placeholder = "data:image/svg+xml;utf8," + encodeURIComponent(
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#dfe5e1"/>' +
   '<path d="M60 115h200l-18-34a14 14 0 0 0-12-8h-96a14 14 0 0 0-12 8z" fill="#9fb0a8"/>' +
@@ -51,7 +51,7 @@ function cardHTML(v) {
     </article>`;
 }
 
-// 4. Render: count, active filters, then cards OR the empty state
+// Render: count, active filters, then cards OR the empty state
 const resultsEl = document.getElementById("results");
 const countEl = document.getElementById("results-count");
 const emptyEl = document.getElementById("empty-state");
@@ -73,7 +73,7 @@ if (matches.length === 0) {
   resultsEl.innerHTML = matches.map(cardHTML).join("");
 }
 
-// 5. Reset Filters: reload the page with no query string = all inventory
+// Reset Filters: reload the page with no query string = all inventory
 document.getElementById("reset-btn").addEventListener("click", () => {
   window.location.href = window.location.pathname;
 });
