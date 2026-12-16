@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RLO: Inventory Results</title>
+    <link rel="stylesheet" href="/css/body-type.css" />
+    <link rel="stylesheet" href="/css/inventory.css" />
+
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">
+                RLO<span class="logo-accent"> Auto</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Inventory</a>
+                <a href="#" class="nav-link">Sell/Trade</a>
+                <a href="servicing.html" class="nav-link">Service</a>
+                <a href="#" class="nav-link">Contact</a>
+                <a href="body-type.html" class="nav-link">Browse By Body-Type</a>
+
+            </nav>
+
+            <div class="header-cta">
+                <button class="btn-primary">
+                    Book a Call
+                </button>
+            </div>
+
+            <button id="menuButton" class="menu-button">
+                ☰
+            </button>
+
+        </div>
+
+         <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+            <div class="mobile-menu-inner">
+                <a href="index.html">Inventory</a>
+                <a href="#">Sell/Trade</a>
+                <a href="servicing.html">Service</a>
+                <a href="#">Contact</a>
+                <a href="body-type.html" class="nav-link">Browse By Body-Type</a>
+
+                <button class="btn-primary">
+                    Book a Call
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="container" class="results-section">
+        <div class="container">
+            <h1 class="hero-text">Inventory</h1>
+            <p id="results-count" aria-live="polite"></p>
+            <p id="active-filters" class="filters"></p>
+        
+            <!-- Shown only when nothing matches -->
+            <section id="empty-state" class="empty" hidden>
+                <h2>No exact matches found</h2>
+                <p>Try removing a filter or raising your max price.</p>
+                <button id="reset-btn" type="button">Reset Filters</button>
+            </section>
+        
+            <!-- Cards are inserted here by inventory.js -->
+            <section id="results" class="grid"></section>
+        </div>
+    </section>
+    
+    <!-- data.js must load BEFORE inventory.js -->
+    <script src="js/data.js"></script>
+    <script src="js/inventory.js"></script>
+
+    <footer class="footer">
+        <a href="#" class="footer-link">About Us</a>
+        <a href="#" class="footer-link">Contact Us</a>
+        <a href="#" class="footer-link">Find Us</a>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Accessibility</a>
+    </footer>
+
+   
+
+  </body>
+</html>
