@@ -86,7 +86,7 @@ list.forEach(vehicle=>{
 
 container.innerHTML += `
 <div class="vehicle-card">
-<h3>${vehicle.make} ${vehicle.model}</h3>
+<h2>${vehicle.make} ${vehicle.model}</h2>
 <p>${vehicle.condition}</p>
 <p>$${vehicle.price.toLocaleString()}</p>
 <button class="add btn-primary mt-4 block" data-name="${vehicle.make} ${vehicle.model}" data-price="${vehicle.price}">
