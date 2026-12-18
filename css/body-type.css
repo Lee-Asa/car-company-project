@@ -161,7 +161,8 @@ button, select {
 }
 
 .btn-primary{
-background:#3B82F6;
+background:#0000FF;
+   /* color=#3B82F6 */
 padding:12px 24px;
 border-radius:12px;
 font-weight:600;

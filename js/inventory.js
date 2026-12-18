@@ -26,11 +26,8 @@ const matches = vehicles.filter(v => {
 });
 
 // Build a card for one vehicle
-const placeholder = "data:image/svg+xml;utf8," + encodeURIComponent(
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180"><rect width="320" height="180" fill="#dfe5e1"/>' +
-  '<path d="M60 115h200l-18-34a14 14 0 0 0-12-8h-96a14 14 0 0 0-12 8z" fill="#9fb0a8"/>' +
-  '<circle cx="105" cy="118" r="14" fill="#5b6f66"/><circle cx="215" cy="118" r="14" fill="#5b6f66"/></svg>'
-);
+const placeholder = "images/body-type/placeholder.jpg"
+
 
 function cardHTML(v) {
   const title = `${v.year} ${v.make} ${v.model}`;
